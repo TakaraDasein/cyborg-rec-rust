@@ -1,0 +1,20 @@
+# Cyborg REC - Configuration File Example
+# Copy this file to ~/.config/cyborg-rec/config.toml and customize it
+
+# Directory where videos will be saved
+video_dir = "/home/efren-cyborg/Videos"
+
+# Frames per second for video recording
+fps = 30
+
+# Video quality (low, medium, high)
+quality = "high"
+
+# Audio source: "default" for default device, or specify a specific PulseAudio source
+audio_source = "default"
+
+# Theme colors (RGB values)
+[theme]
+primary_color = [255, 165, 0]     # Orange - Selection color
+secondary_color = [255, 0, 0]     # Red - REC color
+text_color = [150, 150, 150]      # Gray - General text color

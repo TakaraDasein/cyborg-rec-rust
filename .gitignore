@@ -1,0 +1,35 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (usuario debe crear el suyo)
+config.toml
+
+# Logs y temporales
+*.log
+/tmp/
+*.tmp
+
+# Videos de prueba (no subir archivos grandes)
+*.mp4
+*.mp3
+*.mkv
+*.avi
+
+# Debugging
+debug_*
+test_output_*
+
